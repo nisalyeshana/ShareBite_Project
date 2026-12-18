@@ -1,0 +1,52 @@
+# ShareBite – Food Sharing Platform
+
+## About the Project
+ShareBite is a web-based food-sharing platform designed to reduce food waste and connect people who have extra food with those who need it.
+
+## Technologies Used
+- Java
+- Spring Boot
+- HTML, CSS, JavaScript
+- H2 Database
+- Maven
+
+## Requirements
+- Java JDK 17 or later
+- Apache Maven 3.8+
+- Visual Studio Code or IntelliJ IDEA
+- Web Browser
+
+## How to Run the Project
+
+### Step 1: Open the Project
+Open Visual Studio Code and select the `ShareBite_Project` folder.
+
+### Step 2: Open Terminal
+Open the VS Code terminal using:
+
+`Ctrl + Shift + ~`
+
+### Step 3: Navigate to the Project Folder
+Make sure the terminal is in the project root directory, where `pom.xml` is located.
+
+### Step 4: Run the Application
+Execute the following command:
+
+```bash
+mvn spring-boot:run
+```
+
+Wait until the application starts successfully.
+
+### Step 5: Open in Browser
+Open your web browser and visit:
+
+`http://localhost:8080`
+
+The ShareBite application will now be available.
+
+## Stop the Application
+Press `Ctrl + C` in the terminal to stop the running application.
+
+## Database
+The project uses an H2 in-memory database for data storage.
